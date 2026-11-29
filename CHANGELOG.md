@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.7](https://github.com/tftio/tftio-lib/compare/v0.4.6...v0.4.7) - 2026-11-29
+
+### Other
+
+- *(deps)* update mise tool pins (non-major) ([#6](https://github.com/tftio/tftio-lib/pull/6))
+
 ## [0.4.6](https://github.com/tftio/tftio-lib/compare/v0.4.5...v0.4.6) - 2026-11-23
 
 ### Other
