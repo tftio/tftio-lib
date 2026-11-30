@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.4.9](https://github.com/tftio/tftio-lib/compare/v0.4.8...v0.4.9) - 2026-11-30
+
+### Other
+
+- *(deps)* update cargo dependencies (non-major) ([#18](https://github.com/tftio/tftio-lib/pull/18))
+
 ## [0.4.8](https://github.com/tftio/tftio-lib/compare/v0.4.7...v0.4.8) - 2026-11-30
 
 ### Fixed
