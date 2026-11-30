@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.8](https://github.com/tftio/tftio-lib/compare/v0.4.7...v0.4.8) - 2026-11-30
+
+### Fixed
+
+- restore baseline CI checks ([#22](https://github.com/tftio/tftio-lib/pull/22))
+- remove obsolete cargo-deny fetch setting ([#20](https://github.com/tftio/tftio-lib/pull/20))
+
 ## [0.4.7](https://github.com/tftio/tftio-lib/compare/v0.4.6...v0.4.7) - 2026-11-29
 
 ### Other
