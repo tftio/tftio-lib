@@ -1161,7 +1161,10 @@ mod tests {
 
         apply_agent_surface(&mut command, &spec, &AgentModeContext { active: true });
 
-        assert!(visible_capabilities(&spec, &AgentModeContext { active: true }).is_empty());
+        assert_eq!(
+            visible_capabilities(&spec, &AgentModeContext { active: true }),
+            []
+        );
         assert!(command.find_subcommand("query").is_none());
         assert!(command.find_subcommand("status").is_none());
         assert!(command.find_subcommand("admin").is_none());
@@ -1553,7 +1556,7 @@ mod tests {
 
         let capabilities = visible_capabilities(&spec, &AgentModeContext { active: false });
 
-        assert!(capabilities.is_empty());
+        assert_eq!(capabilities, []);
     }
 
     #[test]
@@ -1908,6 +1911,6 @@ mod tests {
 
         assert_eq!(SURFACE.hooks().len(), 1);
         assert_eq!(SURFACE.hooks()[0].name(), "plan-validate");
-        assert!(AgentSurfaceSpec::new(&[]).hooks().is_empty());
+        assert_eq!(AgentSurfaceSpec::new(&[]).hooks(), []);
     }
 }
