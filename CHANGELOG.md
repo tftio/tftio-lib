@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.10](https://github.com/tftio/tftio-lib/compare/v0.4.9...v0.4.10) - 2026-12-07
+
+### Other
+
+- *(deps)* update rust crate serde_json to 1.0.157 ([#25](https://github.com/tftio/tftio-lib/pull/25))
+- *(deps)* update mise tool pins (non-major) ([#24](https://github.com/tftio/tftio-lib/pull/24))
+
 ## [0.4.9](https://github.com/tftio/tftio-lib/compare/v0.4.8...v0.4.9) - 2026-11-30
 
 ### Other
