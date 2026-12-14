@@ -6,7 +6,7 @@ rust = { version = "1.100.1", profile = "minimal", components = [
   "rust-analyzer",
   "llvm-tools",
 ] }
-prek = "0.6.0"
+prek = "0.6.1"
 cocogitto = "7.0.0"
 taplo = "0.10.0"
 shellcheck = "0.12.0"
