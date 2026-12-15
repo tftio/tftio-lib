@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.11](https://github.com/tftio/tftio-lib/compare/v0.4.10...v0.4.11) - 2026-12-15
+
+### Other
+
+- *(deps)* lock file maintenance ([#28](https://github.com/tftio/tftio-lib/pull/28))
+- *(deps)* update dependency prek to v0.6.1 ([#27](https://github.com/tftio/tftio-lib/pull/27))
+
 ## [0.4.10](https://github.com/tftio/tftio-lib/compare/v0.4.9...v0.4.10) - 2026-12-07
 
 ### Other
