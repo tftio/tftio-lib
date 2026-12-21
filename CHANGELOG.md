@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.4.11](https://github.com/tftio/tftio-lib/compare/v0.4.10...v0.4.11) - 2026-12-21
+
+### Other
+
+- *(deps)* update mise tool pins (non-major) ([#30](https://github.com/tftio/tftio-lib/pull/30))
+- *(deps)* update rust crate serde to 1.0.230 ([#31](https://github.com/tftio/tftio-lib/pull/31))
+- *(deps)* lock file maintenance ([#28](https://github.com/tftio/tftio-lib/pull/28))
+- *(deps)* update dependency prek to v0.6.1 ([#27](https://github.com/tftio/tftio-lib/pull/27))
+
 ## [0.4.10](https://github.com/tftio/tftio-lib/compare/v0.4.9...v0.4.10) - 2026-12-07
 
 ### Other
